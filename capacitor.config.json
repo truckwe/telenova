@@ -1,0 +1,8 @@
+{
+  "appId": "com.truckwe.telenova",
+  "appName": "TeleNova",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
